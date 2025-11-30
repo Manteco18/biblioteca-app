@@ -1,0 +1,144 @@
+/* Contenedor centrado */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  color: #4b3a28;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.4);
+}
+
+/* Tabla estilo glass */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  overflow: hidden;
+  margin-top: 25px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* Encabezado */
+thead {
+  background: rgba(75, 58, 40, 0.85);
+  color: #fff;
+
+  th {
+    padding: 14px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    text-align: left;
+    font-size: 1rem;
+  }
+}
+
+/* Cuerpo */
+tbody td {
+  padding: 14px;
+  color: #3b2c20;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  font-size: 0.95rem;
+}
+
+/* Hover suave */
+tbody tr {
+  transition: background 0.25s ease, transform 0.1s ease;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+}
+
+/* Última fila sin borde */
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Mensajes de carga o vacío */
+p {
+  text-align: center;
+  margin-top: 20px;
+  color: #3b2c20;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+/* ------------------- */
+/*     PARALLAX         */
+/* ------------------- */
+
+.parallax {
+  background-image: url('/assets/1.jpg'); // Cambia si ocupas otro
+  height: 300px;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+
+.footer {
+  background: #0f0f0f;
+  padding: 40px 20px 20px;
+  color: #e7e7e7;
+  text-align: center;
+  border-top: 2px solid #9b7d55; // tono cálido estilo fantasy
+
+  .footer-content {
+    max-width: 900px;
+    margin: 0 auto;
+
+    h3 {
+      font-size: 1.9rem;
+      margin-bottom: 10px;
+      font-weight: 600;
+      color: #d4c5a1;
+      letter-spacing: 1px;
+    }
+
+    p {
+      margin: 4px 0 10px;
+      font-size: 1rem;
+      color: #ccc;
+    }
+
+    .social-links {
+      margin: 18px 0;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+
+      a {
+        color: #d4c5a1;
+        font-size: 1.7rem;
+        transition: 0.3s ease;
+
+        &:hover {
+          color: #f6e9c8;
+          transform: scale(1.2) translateY(-3px);
+          text-shadow: 0 0 10px rgba(255, 243, 211, 0.8);
+        }
+      }
+    }
+  }
+
+  .footer-bottom {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+    p {
+      font-size: 0.9rem;
+      color: #bdbdbd;
+      margin: 0;
+    }
+  }
+}
+

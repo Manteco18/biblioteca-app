@@ -1,0 +1,75 @@
+// PALETA PRINCIPAL (Verde natural / bosque)
+$green-light:        #DCE8A6;
+$green-moss:         #8C9F60;
+$green-forest:       #5F6B2D;
+$green-olive:        #98A66C;
+$green-muted:        #AAB77A;
+$green-deep:         #42421D;
+
+// PALETA SECUNDARIA (Tierra / madera)
+$brown-wood:         #6A5B2B;
+$beige-earth:        #C8B27A;
+$olive-warm:         #8F8F57;
+
+// UTILIDADES
+$bg-body:            $green-light;
+$text-main:          #2A2A1A;
+
+
+// Reset básico
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: $bg-body;
+  color: $text-main;
+  font-family: "Georgia", serif; // estilo Tolkien vibes
+}
+
+// Header estilo Bosque Rivendel
+header.navbar {
+  background-color: $green-forest;
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 4px solid $brown-wood;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.25);
+
+  h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  nav {
+    display: flex;
+    gap: 1rem;
+
+    a {
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      background-color: $green-olive;
+      color: #fff;
+      transition: 0.2s ease-in-out;
+
+      &:hover {
+        background-color: $brown-wood;
+      }
+
+      &.activo {
+        background-color: $green-deep;
+      }
+    }
+  }
+}
+
+// Contenido principal
+main {
+  padding: 2rem;
+}

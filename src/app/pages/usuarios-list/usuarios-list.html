@@ -1,0 +1,61 @@
+<h1>Lista de Usuarios</h1>
+
+<br>
+
+<div class="container mt-4">
+
+  @if (cargando()) {
+    <div>
+      <p>Cargando datos...</p>
+    </div>
+  }
+
+  @if (!cargando() && usuarios().length > 0) {
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Email</th>
+          <th>Teléfono</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (item of usuarios(); track item.id_usuario) {
+          <tr>
+            <td>{{ item.id_usuario }}</td>
+            <td>{{ item.nombre }}</td>
+            <td>{{ item.email || '—' }}</td>
+            <td>{{ item.telefono || '—' }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+
+  @if (!cargando() && usuarios().length === 0) {
+    <p>No hay usuarios registrados.</p>
+  }
+
+</div>
+
+<div class="parallax"></div>
+
+<footer class="footer">
+  <div class="footer-content">
+
+    <h3>Librerías Rivendel</h3>
+    <p>Donde cada historia se convierte en una aventura.</p>
+
+    <div class="social-links">
+    <a href="https://www.facebook.com/?locale=es_LA"><i class="bi bi-facebook"></i><span>Facebook</span></a>
+    <a href="https://www.instagram.com/"><i class="bi bi-instagram"></i><span>Instagram</span></a>
+    <a href="http://about.x.com/es"><i class="bi bi-X"></i><span>X</span></a>
+    <a href="https://www.tiktok.com/@stoplookingatmyprofile2/video/7565641790078930231?_r=1&_t=ZS-90xa3ufW12u"><i class="bi bi-tiktok"></i><span>TikTok</span></a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Librerías Rivendel — Todos los derechos reservados.</p>
+  </div>
